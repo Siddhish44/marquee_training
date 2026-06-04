@@ -102,6 +102,7 @@ hr{
     display: flex;
     flex-direction: column;
 }
+
 .poster{
     display: flex;
     justify-content: center;
@@ -126,6 +127,12 @@ hr{
 .movie-cards .info p{
     color: #dc3558;
     font-size: 14px;
+}
+
+.movie-cards .info a{
+    color: #dc3558;
+    font-size: 14px;
+    text-decoration: none;
 }
 
 .card{
@@ -156,3 +163,29 @@ hr{
     display: flex;
     justify-content: space-between;
 }
+
+.hero3{
+    display: flex;
+    justify-content: center;
+    margin: 80px 40px 50px;
+}
+
+.live-events .live{
+    margin-left: 48px;
+}
+
+.events{
+    margin: 10px;
+}
+
+.events img{
+    width: 225px;
+    border-radius: 20px;
+}
+
+.events-card{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 40px 50px;
+}
+
